@@ -1,0 +1,23 @@
+{
+  "currency": "CNY",
+  "price": "56.21",
+  "reference": {
+    "name": "Freelance Toolkit for Claude Code",
+    "currency": "USD",
+    "price": "12.00",
+    "url": "https://ribster014.gumroad.com/l/voqthx",
+    "checked_at": "2026-12-15",
+    "source": "Seller checkout JSON-LD Offer"
+  },
+  "usd_cny": "6.692",
+  "fx_date": "2026-12-14",
+  "fx_source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
+  "multiplier": "0.70",
+  "rounding": "Round down to 0.01 CNY",
+  "scope_note": "按可核实的同类付费产品定价；交付范围存在差异，不代表完全替代或销量排行。",
+  "payment": {
+    "merchant_verified": false,
+    "product_published": false,
+    "checkout_url": null
+  }
+}

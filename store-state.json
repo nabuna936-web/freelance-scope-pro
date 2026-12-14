@@ -1,0 +1,6 @@
+{
+  "state": "not_activated",
+  "checkout_url": null,
+  "actual_order_tested": false,
+  "note": "No payment API or actual order test performed by this script."
+}

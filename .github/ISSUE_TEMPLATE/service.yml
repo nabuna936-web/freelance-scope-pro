@@ -1,0 +1,16 @@
+name: Skill 定制或产品咨询
+description: 咨询业务适配、交付范围与购买进度
+title: "[咨询] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿公开密码、API Key、私人日志或真实客户数据。
+        此表单不收款，不创建订单，提交咨询不产生费用。
+  - type: textarea
+    id: question
+    attributes:
+      label: 想解决的问题或咨询内容
+    validations:
+      required: true
+
